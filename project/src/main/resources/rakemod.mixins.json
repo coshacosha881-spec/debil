@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.rakemod.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "rakemod.refmap.json",
+  "client": ["ClientLevelMixin", "LightTextureMixin"],
+  "injectors": { "defaultRequire": 0 },
+  "minVersion": "0.8"
+}

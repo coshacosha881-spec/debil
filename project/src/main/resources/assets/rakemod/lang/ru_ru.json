@@ -1,0 +1,8 @@
+{
+  "entity.rakemod.rake": "Рейк",
+  "item.rakemod.rake_spawn_egg": "Яйцо призыва рейка",
+  "death.attack.rakemod.rake": "%1$s разорван рейком",
+  "death.attack.rakemod.rake.player": "%1$s разорван рейком",
+  "subtitles.rakemod.roar": "Крик рейка",
+  "subtitles.rakemod.scream": "Рейк вопит"
+}

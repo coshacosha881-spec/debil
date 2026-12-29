@@ -1,0 +1,8 @@
+{
+  "entity.rakemod.rake": "Rake",
+  "item.rakemod.rake_spawn_egg": "Rake Spawn Egg",
+  "death.attack.rakemod.rake": "%1$s was torn apart by the Rake",
+  "death.attack.rakemod.rake.player": "%1$s was torn apart by the Rake",
+  "subtitles.rakemod.roar": "Rake roars",
+  "subtitles.rakemod.scream": "Rake screams"
+}

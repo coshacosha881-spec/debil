@@ -1,0 +1,7 @@
+{
+  "roar": { "subtitle": "subtitles.rakemod.roar", "sounds": ["rakemod:roar"] },
+  "scream": { "subtitle": "subtitles.rakemod.scream", "sounds": [{ "name": "rakemod:scream", "attenuation_distance": 48 }] },
+  "chase": { "sounds": [{ "name": "rakemod:chase", "stream": true }] },
+  "bloodmoon_warning": { "sounds": [{ "name": "rakemod:bloodmoon_warning", "stream": true }] },
+  "bloodmoon_ambience": { "sounds": [{ "name": "rakemod:bloodmoon_ambience", "stream": true }] }
+}
