@@ -14,15 +14,12 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up Java 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-          cache: gradle
 
       - name: Unpack source archive
         shell: bash
@@ -32,7 +29,6 @@ jobs:
           test -f "$archive" || { echo "Archive not found: $archive"; exit 1; }
           mkdir -p project
           unzip -oq "$archive" -d project
-          echo "Extracted files:"
           find project -maxdepth 3 -type f | head -200
           if ! find project -type f \( -name build.gradle -o -name build.gradle.kts \) | grep -q .; then
             echo "No Gradle build file found in the archive."
@@ -49,8 +45,6 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Unpack Minecraft mod source [skip ci]"
             git push
-          else
-            echo "No new extracted files to commit."
           fi
 
       - name: Locate Gradle project
@@ -61,7 +55,6 @@ jobs:
           build_file="$(find project -type f \( -name build.gradle -o -name build.gradle.kts \) | head -n 1)"
           test -n "$build_file"
           echo "dir=$(dirname "$build_file")" >> "$GITHUB_OUTPUT"
-          echo "Using Gradle project: $(dirname "$build_file")"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
